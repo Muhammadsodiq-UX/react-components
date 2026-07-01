@@ -1,0 +1,63 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #111827;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app-container h1 {
+  margin: 0 0 20px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.page-layout {
+  display: grid;
+  gap: 18px;
+}
+
+.component {
+  padding: 20px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+}
+
+.header {
+  border-left: 6px solid #22c55e;
+}
+
+.main-section {
+  border-left: 6px solid #3b82f6;
+}
+
+.footer {
+  border-left: 6px solid #f97316;
+}
+
+.component h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.component p {
+  margin: 0;
+  line-height: 1.6;
+}
+
